@@ -1,0 +1,59 @@
+{
+  "caption": "Generalization of the learned closure. Hill rows use whole-field E_U against DNS/LES; step rows use E_prof against the Driver and Seegmiller profiles (points, not volume; observed subset, not the whole field; experiment, not DNS), so field errors are not comparable across the two geometries. Reattachment errors are in h on the hills and in H on the step. Comparable: OOD fractions (same features, cloud and threshold), region counts, gain fractions as dimensionless ratios, D_U. Reattachment gains follow one project-wide rule: withheld on the hills below 0.5 h of headroom.",
+  "correlation": {
+    "cases": [
+      "PH-a05",
+      "PH-a12",
+      "PH-Re10595",
+      "BFS"
+    ],
+    "n_used": 3,
+    "excluded": [
+      {
+        "case": "BFS",
+        "reason": "gain not quotable (NaN: headroom negative or at or below the resolution) or not scored"
+      }
+    ],
+    "primary_field_gain": {
+      "spearman_rho": 0.5,
+      "p": 0.6666666666666666,
+      "n": 3
+    },
+    "flag": "mixes metrics: E_U whole on hills, E_prof on the step",
+    "D_U": "not computed: D_U present for 1 of 4 test cases"
+  },
+  "missing_inputs": [],
+  "n_rows": 28,
+  "reattachment_gain_rule": {
+    "min_headroom_h": 0.5,
+    "source": "fiml.metrics.REATT_GAIN_MIN_HEADROOM, shared with scripts/make_comparison_table.py",
+    "withheld_label": "not quotable (reattachment headroom below 0.5 h)"
+  },
+  "ood_cloud": {
+    "B": "variant B training cloud (PH-a08, PH-a10, PH-a15)",
+    "A": "variant B training cloud (PH-a08, PH-a10, PH-a15); not variant A's own training set, which also holds the step window"
+  },
+  "row_overrides": [
+    {
+      "variant": "A",
+      "case": "PH-a05",
+      "mode": "coupled",
+      "source": "experiments/aposteriori_variant_a_ph-a05_6000/aposteriori_results.json",
+      "superseded_final_time": "3000",
+      "final_time": "6000"
+    }
+  ],
+  "bfs_inversion": {
+    "stop_reason": "discrepancy",
+    "misfit_history": [
+      3.549888042358471,
+      2.0751855324614352,
+      1.7294113824013397
+    ],
+    "caps": {
+      "end_time": 1250,
+      "chained_end_time": 1750,
+      "timeout_s": 1800
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "BFS",
+  "geometry": "bfs",
+  "model": "SpalartAllmaras",
+  "source": "cases/verification/bfs_l3_re36k at time 2500 (TMR level-3 grid, matched Re_H)",
+  "nu": 2.95614e-05,
+  "Ubar": 0.0,
+  "h": 1.0,
+  "Lx": 171.7777751281,
+  "Ly": 9.0,
+  "lower_wall_patch": "downstreamWall",
+  "periodic_x": false,
+  "u_ref": 1.0649041071499816,
+  "u_ref_rule": "U_x at y = 5 H in the cell column nearest x = -4 H (scripts/score_verification.py, fiml.metrics.bfs_inflow)",
+  "Re_H": 36023.46665414972,
+  "Re_theta_x_minus4": 6642.78380760192,
+  "reference_kind": "profiles",
+  "window": {
+    "x_min": -1.0,
+    "x_max": 20.0,
+    "y_min": 0.0,
+    "y_max": 4.0,
+    "taper_width": 0.5
+  },
+  "baseline_time": "2500",
+  "end_time": 1250,
+  "chained_end_time": 1750,
+  "timeout_s": null,
+  "n_cells": 19968,
+  "volume_sum": 149.00000000000446,
+  "caps_source": "results/bfs_obs_convergence.json"
+}

@@ -1,0 +1,26 @@
+{
+  "alpha": 1.0,
+  "n_iter_run": 2,
+  "stop_reason": "discrepancy",
+  "misfit_history": [
+    3.549888042358471,
+    2.0751855324614352,
+    1.7294113824013397
+  ],
+  "spread_history": [
+    0.9852339342803831,
+    0.9144502983084415,
+    0.8381991118803647
+  ],
+  "alpha_history": [
+    4.0,
+    2.0,
+    1.0
+  ],
+  "n_fail_history": [
+    0,
+    0,
+    0
+  ],
+  "collapsed": false
+}

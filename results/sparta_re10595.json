@@ -1,0 +1,120 @@
+{
+  "SA baseline": {
+    "case": "PH-Re10595",
+    "time": "8000",
+    "E_U": 0.11751339739478918,
+    "E_U_reversed_ref": 0.47558283935454315,
+    "reversed_ref_cells": 1695,
+    "bubble": {
+      "x_sep": 0.2579283463547831,
+      "x_reatt": 7.740937058810007,
+      "length": 7.4830087124552245,
+      "n_regions": 1,
+      "secondary": []
+    }
+  },
+  "SST baseline": {
+    "case": "PH-Re10595_SST",
+    "time": "7000",
+    "E_U": 0.12458845990261024,
+    "E_U_reversed_ref": 0.42509293132425585,
+    "reversed_ref_cells": 1695,
+    "bubble": {
+      "x_sep": 0.273993442618165,
+      "x_reatt": 7.609306532808402,
+      "length": 7.335313090190237,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "steadiness_at_stop": {
+      "steady": true,
+      "interval": [
+        6000.0,
+        7000.0
+      ],
+      "checks": {
+        "dE_U_rel_per_1000": 0.0002920361339947598,
+        "rms_dU_over_Ub_per_1000": 5.814013121656375e-05,
+        "dxr_h_per_1000": 0.00018188396394513973
+      }
+    }
+  },
+  "SpaRTA M(1) consistent, xi 0.1": {
+    "case": "PH-Re10595_SpaRTA_M1c_xi01",
+    "time": "7000",
+    "E_U": 0.05756904049756121,
+    "E_U_reversed_ref": 0.2586162675677977,
+    "reversed_ref_cells": 1695,
+    "bubble": {
+      "x_sep": 0.2855010994794477,
+      "x_reatt": 4.822363206038974,
+      "length": 4.536862106559526,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "steadiness_at_stop": {
+      "steady": true,
+      "interval": [
+        6000.0,
+        7000.0
+      ],
+      "checks": {
+        "dE_U_rel_per_1000": 0.00035351656854229723,
+        "rms_dU_over_Ub_per_1000": 5.10258565560662e-05,
+        "dxr_h_per_1000": 0.0007102955960940349
+      }
+    }
+  },
+  "SpaRTA M(1) paper sign, xi 0.1": {
+    "case": "PH-Re10595_SpaRTA_M1p_xi01",
+    "time": "7000",
+    "E_U": 0.0576709867474241,
+    "E_U_reversed_ref": 0.2556957431454559,
+    "reversed_ref_cells": 1695,
+    "bubble": {
+      "x_sep": 0.2857659339481401,
+      "x_reatt": 4.832912219741537,
+      "length": 4.5471462857933975,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "steadiness_at_stop": {
+      "steady": true,
+      "interval": [
+        6000.0,
+        7000.0
+      ],
+      "checks": {
+        "dE_U_rel_per_1000": 0.00030624185849700435,
+        "rms_dU_over_Ub_per_1000": 4.921621646491977e-05,
+        "dxr_h_per_1000": 0.0007308366039877612
+      }
+    }
+  },
+  "SpaRTA M(2) consistent, xi 0.1": {
+    "case": "PH-Re10595_SpaRTA_M2c_xi01",
+    "time": "7000",
+    "E_U": 0.08860403065286872,
+    "E_U_reversed_ref": 0.832691965018725,
+    "reversed_ref_cells": 1695,
+    "bubble": {
+      "x_sep": 0.3126749948546043,
+      "x_reatt": 3.7039098057017488,
+      "length": 3.3912348108471444,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "steadiness_at_stop": {
+      "steady": true,
+      "interval": [
+        6000.0,
+        7000.0
+      ],
+      "checks": {
+        "dE_U_rel_per_1000": 0.0001414746037893601,
+        "rms_dU_over_Ub_per_1000": 8.216593244440731e-05,
+        "dxr_h_per_1000": 0.00011468354550325799
+      }
+    }
+  }
+}

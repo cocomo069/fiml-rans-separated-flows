@@ -1,0 +1,28 @@
+{
+  "les_variables": [
+    "x",
+    "y",
+    "p",
+    "u/Ub",
+    "v/Ub",
+    "w/Ub",
+    "nu_t/nu",
+    "uu/Ub^2",
+    "vv/Ub^2",
+    "ww/Ub^2",
+    "uv/Ub^2",
+    "uw/Ub^2",
+    "vw/Ub^2",
+    "k/Ub^2"
+  ],
+  "les_crest_bulk_over_Ub": 1.0045523258240492,
+  "rans_crest_bulk_target": 0.028049256045219913,
+  "rans_crest_bulk_interpolated": 0.02805216548775683,
+  "rans_crest_bulk_relative_error": 0.00010372619267424424,
+  "heldout_rms_u_over_Ub": 0.004952979034607207,
+  "heldout_rms_v_over_Ub": 0.0007956520303066456,
+  "rans_cells": 14751,
+  "nearest_fallback_cells": 513,
+  "nearest_fallback_max_distance_h": 0.04934126879613807,
+  "note": "Crest bulk of the interpolated field is the face-area-weighted mean of the inlet-patch owner-cell velocity, the same definition the campaign used for u_crest_ref on PH-a10."
+}

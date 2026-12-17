@@ -1,0 +1,35 @@
+{
+  "case": "flatplate",
+  "time": "8000",
+  "n_cells": 13056,
+  "converged": false,
+  "cf_at_x097": 0.002727436678099009,
+  "sign_note": "wallShearStress negated to make attached-flow Cf positive",
+  "comparisons": {
+    "FUN3D incompressible SA, N=13056 (same grid)": {
+      "reference": 0.002726642415,
+      "relative_difference": 0.0002912971259595355
+    },
+    "CFL3D SA, N=13056 (same grid)": {
+      "reference": 0.00271115173,
+      "relative_difference": 0.006006653157331447
+    },
+    "FUN3D compressible SA, N=13056 (same grid)": {
+      "reference": 0.00270215403362043,
+      "relative_difference": 0.009356477892825638
+    },
+    "FUN3D incompressible SA, N=208896 (finest)": {
+      "reference": 0.002729090163,
+      "relative_difference": -0.0006058740467458931
+    }
+  },
+  "gate": "within 2 percent of FUN3D incompressible SA, N=13056 (same grid)",
+  "passed": true,
+  "reversed_near_wall_cells_on_plate": 0,
+  "yplus_first_cell": {
+    "max": 0.368883407769,
+    "max_for_x_gt_0p01": 0.245336895271,
+    "median": 0.2001607833065
+  },
+  "cf_curve_vs_cfl3d_rel_rms_0p1_to_2": 0.00898992743692233
+}

@@ -1,0 +1,191 @@
+{
+  "config": {
+    "name": "twin",
+    "case": "PH-a10",
+    "restart_time": "4782",
+    "end_time": 2000,
+    "truth": {
+      "amplitude": 1.5,
+      "x0": 2.5,
+      "y0": 1.15,
+      "lx": 2.5,
+      "ly": 0.4,
+      "noise_frac": 0.02,
+      "seed": 42
+    },
+    "kl": {
+      "sigma": 0.5,
+      "ell_x": 0.5,
+      "ell_y": 0.25,
+      "n_kl": 40,
+      "n_landmarks": 3000,
+      "seed": 0
+    },
+    "eki": {
+      "observe_variant": "full",
+      "sigma_obs_frac": 0.02,
+      "n_ensemble": 36,
+      "n_iter": 10,
+      "seed": 1,
+      "tau": 1.43,
+      "rho": 0.7,
+      "beta_clip": [
+        -2.3,
+        2.3
+      ],
+      "max_workers": 2,
+      "chained_restart_cap": 900
+    }
+  },
+  "n_obs": 29502,
+  "sigma_obs": 0.0005598649872904781,
+  "synthetic_noise_std": 0.0005598649872904781,
+  "limit_cycle_floor_abs": 3e-05,
+  "limit_cycle_to_sigma_obs_ratio": 0.05358434744274323,
+  "kl_trace_capture_fraction": 0.6684841197377367,
+  "kl_basis_representability_of_truth": {
+    "n_kl": 40,
+    "relative_l2_residual": 0.138724040016725,
+    "energy_captured_fraction": 0.9807556407214381,
+    "note": "Projection of the actual log(beta_true) field onto span(Phi), not the ensemble-averaged prior trace fraction above -- this is the number that separates a basis problem from an inversion problem."
+  },
+  "eki": {
+    "n_iter_run": 3,
+    "stop_reason": "discrepancy",
+    "misfit_history": [
+      13.986392458469899,
+      5.807809628930798,
+      2.986569078475606,
+      1.6849399911384608
+    ],
+    "spread_history": [
+      0.9852339342803831,
+      0.9776143281479266,
+      0.9710509070701618,
+      0.9513978836927123
+    ],
+    "alpha_history": [
+      16384.0,
+      32768.0,
+      16384.0,
+      8192.0
+    ],
+    "n_fail_history": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "target_misfit": 2.0448999999999997,
+    "final_r_norm": 222.9553758458559,
+    "target_r_norm": 245.61889137442176,
+    "ensemble_collapsed": false
+  },
+  "chained_restart_verification": {
+    "per_iteration": [
+      {
+        "iteration": 0,
+        "n_members": 36,
+        "n_converged": 36,
+        "n_chained_from_other_member": 0,
+        "caps_used": [
+          2000
+        ],
+        "mean_wall_time_s": 206.1578340397778,
+        "total_wall_time_s": 7421.682025432001,
+        "mean_iterations_reported": 2000.0
+      },
+      {
+        "iteration": 1,
+        "n_members": 36,
+        "n_converged": 36,
+        "n_chained_from_other_member": 0,
+        "caps_used": [
+          900
+        ],
+        "mean_wall_time_s": 101.97669429330563,
+        "total_wall_time_s": 3671.1609945590026,
+        "mean_iterations_reported": 900.0
+      },
+      {
+        "iteration": 2,
+        "n_members": 36,
+        "n_converged": 36,
+        "n_chained_from_other_member": 0,
+        "caps_used": [
+          900
+        ],
+        "mean_wall_time_s": 88.38347409830537,
+        "total_wall_time_s": 3181.805067538993,
+        "mean_iterations_reported": 900.0
+      },
+      {
+        "iteration": 3,
+        "n_members": 36,
+        "n_converged": 36,
+        "n_chained_from_other_member": 0,
+        "caps_used": [
+          900
+        ],
+        "mean_wall_time_s": 104.0724065399444,
+        "total_wall_time_s": 3746.606635437998,
+        "mean_iterations_reported": 900.0
+      }
+    ],
+    "baseline_vs_chained_saving": {
+      "mean_wall_time_s_iteration0_baseline_restart": 206.1578340397778,
+      "cap_iteration0": 2000,
+      "mean_wall_time_s_chained_restart_iter_gt0": 98.1441916438518,
+      "cap_chained": 900,
+      "fractional_wall_time_saving": 0.5239366376690053
+    },
+    "total_forward_solves": 144,
+    "total_solve_wall_time_s": 18021.254722967995
+  },
+  "E_U_baseline_vs_truth": 0.13335399961374422,
+  "E_U_recovered_vs_truth": 0.03635242366373006,
+  "E_U_ratio_recovered_over_baseline": 0.2726009251242838,
+  "target_ratio": 0.2,
+  "ratio_meets_target": false,
+  "correlation_logbeta_recovered_vs_true": 0.5275517830226457,
+  "reattachment": {
+    "truth": 5.006708718373518,
+    "baseline": 7.7475718823742055,
+    "recovered": 7.565869623343828
+  },
+  "separation": {
+    "truth": 0.2758364813888763,
+    "baseline": 0.2508157444425315,
+    "recovered": 0.26985505273862886
+  },
+  "primary_bubble_detail": {
+    "truth": {
+      "x_sep": 0.2758364813888763,
+      "x_reatt": 5.006708718373518,
+      "length": 4.730872236984641,
+      "n_regions": 2,
+      "secondary": [
+        [
+          6.3804,
+          7.5145
+        ]
+      ]
+    },
+    "baseline": {
+      "x_sep": 0.2508157444425315,
+      "x_reatt": 7.7475718823742055,
+      "length": 7.496756137931674,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "recovered": {
+      "x_sep": 0.26985505273862886,
+      "x_reatt": 7.565869623343828,
+      "length": 7.296014570605199,
+      "n_regions": 1,
+      "secondary": []
+    }
+  },
+  "wall_clock_s": 10358.403791189194,
+  "frozen_converged": true
+}

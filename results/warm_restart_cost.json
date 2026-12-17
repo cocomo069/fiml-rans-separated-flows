@@ -1,0 +1,52 @@
+{
+  "members": 4,
+  "workers": 2,
+  "cap": 1500,
+  "res_U": 1e-07,
+  "n_kl": 40,
+  "all_converged": true,
+  "iterations_mean": 1500.0,
+  "iterations_max": 1500,
+  "wall_per_member_mean_s": 150.86332768725,
+  "wall_per_member_max_s": 175.397321448,
+  "batch_wall_s": 322.02041029930115,
+  "throughput_members_per_hour": 44.71766241964586,
+  "per_member": [
+    {
+      "member": 0,
+      "converged": true,
+      "iterations": 1500,
+      "wall_time_s": 175.397321448,
+      "reattachment": NaN,
+      "beta_min": 0.39650582219975294,
+      "beta_max": 1.9600008805582705
+    },
+    {
+      "member": 1,
+      "converged": true,
+      "iterations": 1500,
+      "wall_time_s": 147.427668251,
+      "reattachment": NaN,
+      "beta_min": 0.24836879755706817,
+      "beta_max": 3.817157908895071
+    },
+    {
+      "member": 2,
+      "converged": true,
+      "iterations": 1500,
+      "wall_time_s": 134.17403374100002,
+      "reattachment": NaN,
+      "beta_min": 0.296431809450916,
+      "beta_max": 3.998672686581282
+    },
+    {
+      "member": 3,
+      "converged": true,
+      "iterations": 1500,
+      "wall_time_s": 146.454287309,
+      "reattachment": NaN,
+      "beta_min": 0.32118079246959536,
+      "beta_max": 2.6344141176162426
+    }
+  ]
+}

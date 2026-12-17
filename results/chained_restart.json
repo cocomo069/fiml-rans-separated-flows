@@ -1,0 +1,161 @@
+{
+  "sigma_obs": 0.0014024500000000002,
+  "update_size_log_beta": 0.34116856156876996,
+  "recommended_chained_cap": 900,
+  "path_independence_max_over_sigma": 0.0005992955399475665,
+  "path_independence_rms_over_sigma": 0.00018532361972869562,
+  "reattachment_chained": 7.634727209161497,
+  "reattachment_direct": 7.63474892774513,
+  "rows": [
+    {
+      "iterations": 100,
+      "max_over_sigma": 0.1916583425505365,
+      "rms_over_sigma": 0.02157476768810324,
+      "reattachment": 7.636058395926181
+    },
+    {
+      "iterations": 200,
+      "max_over_sigma": 0.06950674242218988,
+      "rms_over_sigma": 0.012449647260800592,
+      "reattachment": 7.632942538224935
+    },
+    {
+      "iterations": 300,
+      "max_over_sigma": 0.035685128532211466,
+      "rms_over_sigma": 0.008890643579494883,
+      "reattachment": 7.633184485690601
+    },
+    {
+      "iterations": 400,
+      "max_over_sigma": 0.03031765716424843,
+      "rms_over_sigma": 0.0072829672313741494,
+      "reattachment": 7.633687859386658
+    },
+    {
+      "iterations": 500,
+      "max_over_sigma": 0.021279422731647905,
+      "rms_over_sigma": 0.005940264396457567,
+      "reattachment": 7.633701128571941
+    },
+    {
+      "iterations": 600,
+      "max_over_sigma": 0.014934215636208064,
+      "rms_over_sigma": 0.004559490884572908,
+      "reattachment": 7.633730452581981
+    },
+    {
+      "iterations": 700,
+      "max_over_sigma": 0.012602632821134687,
+      "rms_over_sigma": 0.0033109354665018676,
+      "reattachment": 7.634004836411654
+    },
+    {
+      "iterations": 800,
+      "max_over_sigma": 0.010246186031587144,
+      "rms_over_sigma": 0.0024278291197847865,
+      "reattachment": 7.634291097235957
+    },
+    {
+      "iterations": 900,
+      "max_over_sigma": 0.007208033013654036,
+      "rms_over_sigma": 0.0018659722474885364,
+      "reattachment": 7.634464731131231
+    },
+    {
+      "iterations": 1000,
+      "max_over_sigma": 0.005109416948910839,
+      "rms_over_sigma": 0.0014812070408342982,
+      "reattachment": 7.634555343554092
+    },
+    {
+      "iterations": 1100,
+      "max_over_sigma": 0.003805146279724974,
+      "rms_over_sigma": 0.001178584788043333,
+      "reattachment": 7.6346369886494
+    },
+    {
+      "iterations": 1200,
+      "max_over_sigma": 0.002665887411315504,
+      "rms_over_sigma": 0.0009352426116952951,
+      "reattachment": 7.634707054336707
+    },
+    {
+      "iterations": 1300,
+      "max_over_sigma": 0.002261461157259078,
+      "rms_over_sigma": 0.0007435519556059358,
+      "reattachment": 7.6347426658680115
+    },
+    {
+      "iterations": 1400,
+      "max_over_sigma": 0.0019240878462673057,
+      "rms_over_sigma": 0.000590895079063232,
+      "reattachment": 7.634753392060112
+    },
+    {
+      "iterations": 1500,
+      "max_over_sigma": 0.001566933509214402,
+      "rms_over_sigma": 0.00046803074407245207,
+      "reattachment": 7.6347561631490635
+    },
+    {
+      "iterations": 1600,
+      "max_over_sigma": 0.0012506435167030682,
+      "rms_over_sigma": 0.0003703145198357783,
+      "reattachment": 7.634756616865168
+    },
+    {
+      "iterations": 1700,
+      "max_over_sigma": 0.0010268284074301903,
+      "rms_over_sigma": 0.00029683427305480066,
+      "reattachment": 7.634753854145914
+    },
+    {
+      "iterations": 1800,
+      "max_over_sigma": 0.0008768303326327117,
+      "rms_over_sigma": 0.0002461135431412156,
+      "reattachment": 7.63474835582774
+    },
+    {
+      "iterations": 1900,
+      "max_over_sigma": 0.000757963920283069,
+      "rms_over_sigma": 0.00021424746333513004,
+      "reattachment": 7.634742629356631
+    },
+    {
+      "iterations": 2000,
+      "max_over_sigma": 0.0006704230453850366,
+      "rms_over_sigma": 0.00019654204535549043,
+      "reattachment": 7.634738077127452
+    },
+    {
+      "iterations": 2100,
+      "max_over_sigma": 0.0006128206353175054,
+      "rms_over_sigma": 0.00018840215717111854,
+      "reattachment": 7.63473454363801
+    },
+    {
+      "iterations": 2200,
+      "max_over_sigma": 0.0005754499625645153,
+      "rms_over_sigma": 0.00018558037327677095,
+      "reattachment": 7.634731691426321
+    },
+    {
+      "iterations": 2300,
+      "max_over_sigma": 0.0005891691967628963,
+      "rms_over_sigma": 0.00018499522619045076,
+      "reattachment": 7.6347295276897365
+    },
+    {
+      "iterations": 2400,
+      "max_over_sigma": 0.000596865863310221,
+      "rms_over_sigma": 0.0001850949830772878,
+      "reattachment": 7.634728084721182
+    },
+    {
+      "iterations": 2500,
+      "max_over_sigma": 0.0005992955399475665,
+      "rms_over_sigma": 0.00018532361972869562,
+      "reattachment": 7.634727209161497
+    }
+  ]
+}

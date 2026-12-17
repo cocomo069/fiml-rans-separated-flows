@@ -1,0 +1,57 @@
+{
+  "case": "PH-a10",
+  "pairwise_velocity_diff": {
+    "seed 1 vs seed 2": 0.006959349011308701,
+    "seed 1 vs seed 3": 0.008968605617865714,
+    "seed 2 vs seed 3": 0.006211830674505499
+  },
+  "pairwise_rms_log_beta_all_cells": {
+    "seed 1 vs seed 2": 0.6367272139121088,
+    "seed 1 vs seed 3": 0.6848994339063188,
+    "seed 2 vs seed 3": 0.5236428356779219
+  },
+  "regions": {
+    "shear_layer_driver": {
+      "n_cells": 22,
+      "median_beta": {
+        "seed 1": 1.709971692445,
+        "seed 2": 1.63953320705,
+        "seed 3": 1.33077392612
+      },
+      "median_spread_rel": 0.28494529302252536,
+      "pair_rms_log_beta": {
+        "seed 1 vs seed 2": 0.05937392299228479,
+        "seed 1 vs seed 3": 0.25249827741603975,
+        "seed 2 vs seed 3": 0.20672402019437777
+      }
+    },
+    "recirculation_base": {
+      "n_cells": 2823,
+      "median_beta": {
+        "seed 1": 1.530819705,
+        "seed 2": 1.21741584955,
+        "seed 3": 1.49606241274
+      },
+      "median_spread_rel": 0.25743369085086676,
+      "pair_rms_log_beta": {
+        "seed 1 vs seed 2": 0.4177162021481821,
+        "seed 1 vs seed 3": 0.5423022879575217,
+        "seed 2 vs seed 3": 0.38615106312656583
+      }
+    },
+    "reversed_reference": {
+      "n_cells": 1708,
+      "median_beta": {
+        "seed 1": 1.26106998861,
+        "seed 2": 1.14339379154,
+        "seed 3": 1.5801905923000001
+      },
+      "median_spread_rel": 0.38201781747624547,
+      "pair_rms_log_beta": {
+        "seed 1 vs seed 2": 0.47003950748998735,
+        "seed 1 vs seed 3": 0.6495532365963275,
+        "seed 2 vs seed 3": 0.464781783450435
+      }
+    }
+  }
+}

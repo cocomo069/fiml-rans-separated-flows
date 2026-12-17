@@ -1,0 +1,23 @@
+    // SpaRTA M(1), eq. 25 of arXiv:1905.07510 (trained on CBFS13700), coefficients verified
+    // against the PDF text layer. Terms: (tensorIndex I1power I2power coefficient)
+    //   bDelta = (24.94 I1^2 + 2.65 I2) T1 + 2.96 T2 + (2.49 I2 + 20.05) T3 + (2.49 I1 + 14.93) T4
+    //   bR     = 0.4 T1
+    kOmegaSSTSpaRTACoeffs
+    {
+        bDeltaTerms
+        (
+            (1 2 0 24.94)
+            (1 0 1 2.65)
+            (2 0 0 2.96)
+            (3 0 1 2.49)
+            (3 0 0 20.05)
+            (4 1 0 2.49)
+            (4 0 0 14.93)
+        );
+        bRTerms
+        (
+            (1 0 0 0.4)
+        );
+        bDeltaScale             1;
+        productionConvention    consistent;
+    }

@@ -1,0 +1,3 @@
+kOmegaSSTTBNNModels.C
+
+LIB = $(FOAM_USER_LIBBIN)/libkOmegaSSTTBNN

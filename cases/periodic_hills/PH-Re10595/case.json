@@ -1,0 +1,12 @@
+{
+  "alpha": 1,
+  "nu": 2.642756e-06,
+  "Ubar": 0.020188,
+  "h": 1.0,
+  "Lx": 9.0,
+  "Ly": 3.036,
+  "model": "SpalartAllmaras",
+  "source": "PH-a10 geometry with the dataset's own alternative viscosity",
+  "Re_nominal": 10595,
+  "reference": "NASA TMR periodic hill LES at Re 10595, 196x128 grid, requires interpolation onto the RANS mesh"
+}

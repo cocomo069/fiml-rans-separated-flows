@@ -1,0 +1,89 @@
+[
+  {
+    "case": "PH-a05",
+    "restart_time": "4143",
+    "n_cells": 14751,
+    "recirc_cells": 3385,
+    "x_reatt_reference": 6.55450519454064,
+    "reference_n_regions": 2,
+    "baseline": {
+      "E_whole": 0.0564780599964344,
+      "E_recirc": 0.31861122863268737,
+      "reatt_err": 0.08183635626490915,
+      "x_reatt": 6.636341550805549,
+      "x_sep": 1.375443403509522,
+      "n_regions": 3
+    },
+    "inversion": {
+      "E_whole": 0.03928310400789294,
+      "E_recirc": 0.24440797229173458,
+      "reatt_err": 0.03469859851319601,
+      "x_reatt": 6.589203793053836,
+      "x_sep": 1.3728982715494245,
+      "n_regions": 3
+    },
+    "ml": {
+      "coupled": {
+        "E_whole": 0.08113076929866239,
+        "E_recirc": 0.730296798904014,
+        "reatt_err": 0.02764307958248846,
+        "x_reatt": 6.526862114958152,
+        "x_sep": 1.0922029015759998,
+        "n_regions": 2,
+        "converged": false,
+        "n_iters": 6000,
+        "last_time": 6000,
+        "fatal": false,
+        "sigfpe_fired": false,
+        "n_bounding": 0,
+        "final_residuals": {
+          "Ux": 1.28042087147e-06,
+          "Uy": 2.51697000524e-06,
+          "p": 0.000505175748806,
+          "nuTilda": 4.22789957426e-06
+        },
+        "residuals_finite": true,
+        "diverged": false,
+        "final_time": "6000",
+        "status": "ok",
+        "gain_whole": -1.4337174994025172,
+        "reduction_whole": -0.43650063943032713,
+        "gain_recirc": -5.548079566477425,
+        "reduction_recirc": -1.2921251144790646,
+        "gain_reatt": 1.1496787133548185,
+        "reduction_reatt": 0.6622151712986075
+      },
+      "frozen300": {
+        "E_whole": 0.04949439802783834,
+        "E_recirc": 0.3136735005418097,
+        "reatt_err": 0.06459973335399116,
+        "x_reatt": 6.6191049278946315,
+        "x_sep": 1.3389288284501921,
+        "n_regions": 3,
+        "converged": false,
+        "n_iters": 6000,
+        "last_time": 6000,
+        "fatal": false,
+        "sigfpe_fired": false,
+        "n_bounding": 0,
+        "final_residuals": {
+          "Ux": 1.45321443625e-06,
+          "Uy": 1.68012977866e-06,
+          "p": 0.00480106534487,
+          "nuTilda": 5.89456689785e-06
+        },
+        "residuals_finite": true,
+        "diverged": false,
+        "final_time": "6000",
+        "status": "ok",
+        "gain_whole": 0.4061459635750101,
+        "reduction_whole": 0.12365265324334716,
+        "gain_recirc": 0.06654328036750236,
+        "reduction_recirc": 0.015497658736221612,
+        "gain_reatt": 0.36566488804384323,
+        "reduction_reatt": 0.210623049431991
+      }
+    },
+    "drift": {}
+  }
+]

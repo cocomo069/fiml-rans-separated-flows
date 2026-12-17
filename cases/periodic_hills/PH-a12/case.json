@@ -1,0 +1,10 @@
+{
+  "alpha": 1.2,
+  "nu": 5e-06,
+  "Ubar": 0.020188,
+  "h": 1.0,
+  "Lx": 9.77159977,
+  "Ly": 3.036,
+  "model": "SpalartAllmaras",
+  "source": "case_1p2"
+}

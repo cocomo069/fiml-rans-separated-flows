@@ -1,0 +1,63 @@
+{
+  "case": "bfs_l3_re36k",
+  "time": "2500",
+  "n_cells": 19968,
+  "nu": 2.95614e-05,
+  "converged": false,
+  "xr_cfl3d_sa_from_shipped_cf": 6.066128401305779,
+  "cfl3d_crossings": [
+    [
+      0.05568702834062971,
+      "neg->pos"
+    ],
+    [
+      1.0065682001441518,
+      "pos->neg"
+    ],
+    [
+      6.066128401305779,
+      "neg->pos"
+    ]
+  ],
+  "xr_wall_shear": 6.008907484615754,
+  "xr_near_wall_velocity": 6.008930488464113,
+  "indicator_relative_disagreement": 3.82827666300843e-06,
+  "wall_shear_sign_applied": -1.0,
+  "crossings_wall_shear": [
+    [
+      1.0029811781459708,
+      "pos->neg"
+    ],
+    [
+      6.008907484615754,
+      "neg->pos"
+    ]
+  ],
+  "crossings_near_wall_velocity": [
+    [
+      1.0030036218804756,
+      "pos->neg"
+    ],
+    [
+      6.008930488464113,
+      "neg->pos"
+    ]
+  ],
+  "relative_difference_vs_cfl3d": -0.009432856165343806,
+  "experiment": {
+    "xr": 6.26,
+    "uncertainty": 0.1,
+    "relative_difference": -0.04011062546074207
+  },
+  "gate": "x_r within 5 percent of CFL3D SA and indicators agree within 1 percent",
+  "passed": true,
+  "inflow": {
+    "x_station": -3.82178258295,
+    "U_ref_centre": 1.0649041071499816,
+    "Re_H": 36023.46665414972,
+    "Re_H_target": 36000,
+    "theta": 0.18382119067882344,
+    "Re_theta": 6642.78380760192,
+    "Re_theta_target": 5000
+  }
+}

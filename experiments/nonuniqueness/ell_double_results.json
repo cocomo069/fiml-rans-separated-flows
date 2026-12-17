@@ -1,0 +1,140 @@
+{
+  "variant": "ell_double",
+  "case": "PH-a10",
+  "config": {
+    "variant": "ell_double",
+    "case": "PH-a10",
+    "seed": 1,
+    "kl_sigma": 0.5,
+    "kl_ell_x": 1.0,
+    "kl_ell_y": 0.5,
+    "ne": 36,
+    "n_kl": 40,
+    "observe_variant": "full",
+    "basis_name": "PH-a10_variant_ell_double",
+    "tau": 1.43,
+    "rho": 0.7,
+    "beta_clip": [
+      -2.3,
+      2.3
+    ],
+    "n_iter": 10,
+    "end_time": 2000,
+    "chained_cap": 900,
+    "kl_landmarks": 3000,
+    "kl_seed": 0,
+    "sigma_obs_frac": 0.02,
+    "restart_time": "4782",
+    "max_workers": 4
+  },
+  "restart_time": "4782",
+  "n_cells": 14751,
+  "u_crest_ref": 0.028049256045219913,
+  "sigma_obs": 0.0005609851209043983,
+  "n_obs": 29502,
+  "kl_basis_name": "PH-a10_variant_ell_double",
+  "kl_n_kl": 40,
+  "kl_trace_capture_fraction": 0.9808936513460977,
+  "misfit0": 10.09751773126234,
+  "eki": {
+    "n_iter_run": 6,
+    "stop_reason": "discrepancy",
+    "misfit_history": [
+      7.315398693701205,
+      4.917866835288305,
+      3.428984252693761,
+      2.7198231084625903,
+      2.3869853134650376,
+      2.1595798078638637,
+      2.0218275047268306
+    ],
+    "spread_history": [
+      0.9852339342803831,
+      0.9738662599420641,
+      0.9582203532156506,
+      0.9397215708246606,
+      0.9033918769894538,
+      0.8772103201237172,
+      0.8379427180857262
+    ],
+    "alpha_history": [
+      32768.0,
+      16384.0,
+      8192.0,
+      4096.0,
+      2048.0,
+      1024.0,
+      512.0
+    ],
+    "n_fail_history": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_r_norm": 244.2293083240645,
+    "target_r_norm": 245.61889137442176,
+    "ensemble_collapsed": false
+  },
+  "n_forward_solves": 252,
+  "n_failed_forward_solves": 0,
+  "frozen_converged": true,
+  "E_U": {
+    "whole_field": {
+      "baseline": 0.0963657063458606,
+      "recovered": 0.038142182827943225,
+      "gain_fraction": 0.6041933974826136
+    },
+    "recirculation_only": {
+      "baseline": 0.5454661612248098,
+      "recovered": 0.2634038409673011,
+      "gain_fraction": 0.51710324179259
+    }
+  },
+  "bubble": {
+    "reference": {
+      "x_sep": 0.20872122175948116,
+      "x_reatt": 4.684256915014439,
+      "length": 4.475535693254958,
+      "n_regions": 2,
+      "secondary": [
+        [
+          7.0681,
+          7.1982
+        ]
+      ]
+    },
+    "baseline": {
+      "x_sep": 0.2508157444425315,
+      "x_reatt": 7.7475718823742055,
+      "length": 7.496756137931674,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "recovered": {
+      "x_sep": 0.25539242789148336,
+      "x_reatt": 7.553963341601761,
+      "length": 7.298570913710277,
+      "n_regions": 1,
+      "secondary": []
+    }
+  },
+  "reattachment_error": {
+    "baseline": 3.0633149673597666,
+    "recovered": 2.869706426587322,
+    "gain_fraction": 0.06320229647796016
+  },
+  "ridge_shape": {
+    "x_centroid": 3.7356495424576392,
+    "y_centroid": 1.059664326946495,
+    "extent_x": 1.04112025812966,
+    "extent_y": 0.597589732843711,
+    "aspect_ratio": 1.7421990387541455,
+    "n_ridge_cells": 2528
+  },
+  "median_beta_shear_layer": 1.4890776514237376,
+  "wall_clock_s": 12213.149588823318
+}

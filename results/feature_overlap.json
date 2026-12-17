@@ -1,0 +1,332 @@
+{
+  "definition": "OOD fraction = share of test cells whose nearest-neighbour distance to the standardised training feature cloud (20 000-cell subsample) exceeds the 95 th percentile of the training cloud's own leave-self-out nearest-neighbour distance",
+  "features": [
+    "eta1",
+    "eta2",
+    "eta3",
+    "eta4",
+    "eta5",
+    "eta6",
+    "eta7"
+  ],
+  "train_cases": [
+    "PH-a08",
+    "PH-a10",
+    "PH-a15"
+  ],
+  "subsample": 20000,
+  "seed": 20260913,
+  "threshold": 0.32006474034386756,
+  "training_pool_cells": 44253,
+  "held_out": {
+    "PH-a05": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.3948884821368043,
+      "ood_fraction_volume": 0.5053929336364511,
+      "median_distance_over_threshold": 0.8444237793533267,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 1831,
+          "ood_fraction_cells": 0.09120699071545603,
+          "ood_fraction_volume": 0.09486754648143361
+        },
+        "recirculation": {
+          "n_cells": 3176,
+          "ood_fraction_cells": 0.37248110831234255,
+          "ood_fraction_volume": 0.54967009038461
+        },
+        "shear_layer": {
+          "n_cells": 7,
+          "ood_fraction_cells": 1.0,
+          "ood_fraction_volume": 1.0
+        },
+        "core": {
+          "n_cells": 9737,
+          "ood_fraction_cells": 0.45886823456916914,
+          "ood_fraction_volume": 0.5195185121958997
+        }
+      },
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.39340121904849784,
+        "recirc": -0.8873663459793509,
+        "reatt": 1.1626505267895542
+      }
+    },
+    "PH-a12": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.21659548505186088,
+      "ood_fraction_volume": 0.31494111991140106,
+      "median_distance_over_threshold": 0.49640620273502634,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 2665,
+          "ood_fraction_cells": 0.03564727954971857,
+          "ood_fraction_volume": 0.02706250183672214
+        },
+        "recirculation": {
+          "n_cells": 1427,
+          "ood_fraction_cells": 0.22845129642606868,
+          "ood_fraction_volume": 0.3592955035383703
+        },
+        "shear_layer": {
+          "n_cells": 24,
+          "ood_fraction_cells": 0.041666666666666664,
+          "ood_fraction_volume": 0.030846890766297628
+        },
+        "core": {
+          "n_cells": 10635,
+          "ood_fraction_cells": 0.260742830277386,
+          "ood_fraction_volume": 0.33140140617398217
+        }
+      },
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.45779257134559387,
+        "recirc": 0.49766824926299597,
+        "reatt": 0.05144489890771091
+      }
+    },
+    "PH-Re10595": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.7367636092468307,
+      "ood_fraction_volume": 0.870595919872155,
+      "median_distance_over_threshold": 1.6345659097892151,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 2553,
+          "ood_fraction_cells": 0.3556600078339209,
+          "ood_fraction_volume": 0.42671454016658983
+        },
+        "recirculation": {
+          "n_cells": 1736,
+          "ood_fraction_cells": 0.48963133640552997,
+          "ood_fraction_volume": 0.6604101944197321
+        },
+        "shear_layer": {
+          "n_cells": 63,
+          "ood_fraction_cells": 0.49206349206349204,
+          "ood_fraction_volume": 0.5215083759749799
+        },
+        "core": {
+          "n_cells": 10399,
+          "ood_fraction_cells": 0.8730647177613232,
+          "ood_fraction_volume": 0.912267459709104
+        }
+      },
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.6147412459537229,
+        "recirc": 0.5118180872977206,
+        "reatt": 0.07777029920419043
+      }
+    },
+    "BFS": {
+      "n_cells": 9406,
+      "ood_fraction_cells": 0.785881352328301,
+      "ood_fraction_volume": 0.9843846297353461,
+      "median_distance_over_threshold": 2.3698599866389194,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 1569,
+          "ood_fraction_cells": 0.2829827915869981,
+          "ood_fraction_volume": 0.5229288317626096
+        },
+        "recirculation": {
+          "n_cells": 1499,
+          "ood_fraction_cells": 0.46497665110073383,
+          "ood_fraction_volume": 0.8415740536864043
+        },
+        "shear_layer": {
+          "n_cells": 24,
+          "ood_fraction_cells": 1.0,
+          "ood_fraction_volume": 1.0
+        },
+        "core": {
+          "n_cells": 6314,
+          "ood_fraction_cells": 0.9862210959771935,
+          "ood_fraction_volume": 0.998055410835505
+        }
+      },
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": NaN,
+        "recirc": NaN,
+        "reatt": NaN
+      },
+      "cells_scope": "correction window (9406 cells)",
+      "whole_domain": {
+        "n_cells": 19968,
+        "ood_fraction_cells": 0.7231570512820513,
+        "ood_fraction_volume": 0.9901698014202909,
+        "median_distance_over_threshold": 2.4044533118984193,
+        "regions": {
+          "attached_bl": {
+            "n_cells": 6246,
+            "ood_fraction_cells": 0.25760486711495356,
+            "ood_fraction_volume": 0.6281271237530369
+          },
+          "recirculation": {
+            "n_cells": 1499,
+            "ood_fraction_cells": 0.46497665110073383,
+            "ood_fraction_volume": 0.8415740536864043
+          },
+          "shear_layer": {
+            "n_cells": 24,
+            "ood_fraction_cells": 1.0,
+            "ood_fraction_volume": 1.0
+          },
+          "core": {
+            "n_cells": 12199,
+            "ood_fraction_cells": 0.9927043200262317,
+            "ood_fraction_volume": 0.9993439160841359
+          }
+        }
+      },
+      "gain_note": "step gains are E_prof (whole), E_prof,low (recirc) and x_r error (reatt), not E_U"
+    }
+  },
+  "leave_one_case_out": {
+    "PH-a08": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.3134024811877161,
+      "ood_fraction_volume": 0.43446122527697195,
+      "median_distance_over_threshold": 0.6366189804632291,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 2086,
+          "ood_fraction_cells": 0.06375838926174497,
+          "ood_fraction_volume": 0.05234435904906489
+        },
+        "recirculation": {
+          "n_cells": 2370,
+          "ood_fraction_cells": 0.2679324894514768,
+          "ood_fraction_volume": 0.4103243207115391
+        },
+        "shear_layer": {
+          "n_cells": 23,
+          "ood_fraction_cells": 0.9565217391304348,
+          "ood_fraction_volume": 0.9560988629791293
+        },
+        "core": {
+          "n_cells": 10272,
+          "ood_fraction_cells": 0.37315031152647976,
+          "ood_fraction_volume": 0.45652289444375505
+        }
+      },
+      "cloud_cases": [
+        "PH-a10",
+        "PH-a15"
+      ],
+      "threshold": 0.2864818239315381,
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.5324859603323386,
+        "recirc": 1.0608736954363678,
+        "reatt": 0.5733530210336298
+      }
+    },
+    "PH-a10": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.28316724289878653,
+      "ood_fraction_volume": 0.40673715841215125,
+      "median_distance_over_threshold": 0.5901410061035934,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 2370,
+          "ood_fraction_cells": 0.05232067510548523,
+          "ood_fraction_volume": 0.040168540880775414
+        },
+        "recirculation": {
+          "n_cells": 1874,
+          "ood_fraction_cells": 0.2545357524012807,
+          "ood_fraction_volume": 0.39612731445915256
+        },
+        "shear_layer": {
+          "n_cells": 22,
+          "ood_fraction_cells": 0.4090909090909091,
+          "ood_fraction_volume": 0.3831857895402558
+        },
+        "core": {
+          "n_cells": 10485,
+          "ood_fraction_cells": 0.3402002861230329,
+          "ood_fraction_volume": 0.4289297708932874
+        }
+      },
+      "cloud_cases": [
+        "PH-a08",
+        "PH-a15"
+      ],
+      "threshold": 0.2883084092613589,
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.5173400729653763,
+        "recirc": 0.5595151021063013,
+        "reatt": 0.5941249822064648
+      }
+    },
+    "PH-a15": {
+      "n_cells": 14751,
+      "ood_fraction_cells": 0.5207782523218765,
+      "ood_fraction_volume": 0.6663453035735026,
+      "median_distance_over_threshold": 1.0436785551125716,
+      "regions": {
+        "attached_bl": {
+          "n_cells": 2954,
+          "ood_fraction_cells": 0.1831415030467163,
+          "ood_fraction_volume": 0.20555504891468213
+        },
+        "recirculation": {
+          "n_cells": 961,
+          "ood_fraction_cells": 0.3891779396462019,
+          "ood_fraction_volume": 0.5400878825348998
+        },
+        "shear_layer": {
+          "n_cells": 22,
+          "ood_fraction_cells": 0.9090909090909091,
+          "ood_fraction_volume": 0.9213582709874057
+        },
+        "core": {
+          "n_cells": 10814,
+          "ood_fraction_cells": 0.6239134455335676,
+          "ood_fraction_volume": 0.7006486151695367
+        }
+      },
+      "cloud_cases": [
+        "PH-a08",
+        "PH-a10"
+      ],
+      "threshold": 0.27399659925965847,
+      "aposteriori_gain_frozen300_fullbudget": {
+        "whole": 0.48354753517639104,
+        "recirc": 0.5517599067597467,
+        "reatt": 0.577540665908752
+      }
+    }
+  },
+  "ood_vs_gain_correlation": {
+    "n": 4,
+    "caveat": "n = 4 held-out cases. With so few points a correlation describes these cases and supports no significance claim; p-values are reported for completeness only.",
+    "gain_whole": {
+      "pearson_r": 0.8076188680665046,
+      "pearson_p": 0.40151181646756134,
+      "spearman_rho": 0.5,
+      "spearman_p": 0.6666666666666666,
+      "n_used": 3,
+      "excluded": [
+        {
+          "case": "BFS",
+          "reason": "gain_whole is NaN: not a quotable gain (headroom negative or at or below the metric resolution), or not scored"
+        }
+      ]
+    },
+    "gain_reatt": {
+      "pearson_r": -0.1581811269994602,
+      "pearson_p": 0.8988740214473402,
+      "spearman_rho": 0.5,
+      "spearman_p": 0.6666666666666666,
+      "n_used": 3,
+      "excluded": [
+        {
+          "case": "BFS",
+          "reason": "gain_reatt is NaN: not a quotable gain (headroom negative or at or below the metric resolution), or not scored"
+        }
+      ]
+    },
+    "mixing_metrics": "hill gains are E_U based, step gains E_prof and x_r based"
+  }
+}

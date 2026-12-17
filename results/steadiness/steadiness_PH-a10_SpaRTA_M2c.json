@@ -1,0 +1,11 @@
+{
+  "case": "cases/periodic_hills/PH-a10_SpaRTA_M2c",
+  "solver_iteration_at_read": 12.0,
+  "solver_finished": false,
+  "n_cells": 14751,
+  "snapshots": [],
+  "verdict": {
+    "steady": false,
+    "reason": "fewer than two complete snapshots"
+  }
+}

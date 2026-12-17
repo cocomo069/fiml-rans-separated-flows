@@ -1,0 +1,10 @@
+# Python 3.12 was used. The Python side needs no OpenFOAM to import; the solver
+# drivers, case builders and shell scripts need OpenFOAM v2412 (see README).
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+matplotlib>=3.8
+torch>=2.2
+pytest>=8.0

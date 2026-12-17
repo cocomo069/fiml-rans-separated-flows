@@ -1,0 +1,54 @@
+{
+  "case": "cases/periodic_hills/PH-a12_SpaRTA_M1c_xi01",
+  "solver_iteration_at_read": 9012.0,
+  "solver_finished": true,
+  "n_cells": 14751,
+  "snapshots": [
+    {
+      "time": 7000.0,
+      "E_U": 0.04137166367341594,
+      "U_b": 0.027769872843035212,
+      "x_r_over_h": 4.967352562825651
+    },
+    {
+      "time": 8000.0,
+      "E_U": 0.041367432131250007,
+      "U_b": 0.027769872872078733,
+      "x_r_over_h": 4.967477905569384,
+      "interval": 1000.0,
+      "rms_dU_over_Ub": 1.1957100374369077e-05,
+      "max_dU_over_Ub": 3.09052213723793e-05
+    },
+    {
+      "time": 9000.0,
+      "E_U": 0.04137035109435978,
+      "U_b": 0.02776987291139211,
+      "x_r_over_h": 4.967548220545788,
+      "interval": 1000.0,
+      "rms_dU_over_Ub": 4.12691826352333e-06,
+      "max_dU_over_Ub": 8.523726700529946e-06
+    }
+  ],
+  "verdict": {
+    "steady": true,
+    "last_interval": [
+      8000.0,
+      9000.0
+    ],
+    "checks": {
+      "dE_U_rel_per_1000": 7.055688512559022e-05,
+      "rms_dU_over_Ub_per_1000": 4.12691826352333e-06,
+      "dxr_h_per_1000": 7.031497640408446e-05
+    },
+    "criteria": {
+      "dE_U_rel_per_1000": 0.0005,
+      "dxr_h_per_1000": 0.001,
+      "rms_dU_over_Ub_per_1000": 0.0001
+    },
+    "passed": {
+      "dE_U_rel_per_1000": true,
+      "dxr_h_per_1000": true,
+      "rms_dU_over_Ub_per_1000": true
+    }
+  }
+}

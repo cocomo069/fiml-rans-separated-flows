@@ -1,0 +1,35 @@
+# OS and editor junk
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.swp
+*.log
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# downloaded reference data (see data/README.md), never committed
+data/raw/
+# built OpenFOAM libraries and case directories, run output
+build/
+runs/
+cases/*/*/0/
+cases/*/*/constant/
+cases/*/*/system/
+cases/*/*/reference/
+cases/verification/
+*.foam
+processor*/
+# regenerated figure output
+figures/out/
+# secrets
+.env
+*.token
+# rebuilt from the case meshes
+figures/cache/*_mesh.npz
+figures/cache/*_trimask.npz
+# backups written by the table scripts
+*.bak_*

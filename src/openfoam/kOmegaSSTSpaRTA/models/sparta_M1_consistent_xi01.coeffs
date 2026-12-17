@@ -1,0 +1,22 @@
+    // SpaRTA M(1), eq. 25 of arXiv:1905.07510, consistent production sign, with the paper's
+    // xi = 0.1 scaling of b^Delta. Applied because M(1) at xi = 1 diverged from the converged SST start on PH-Re10595.
+    // Terms identical to sparta_M1_consistent.coeffs; R is not scaled.
+    kOmegaSSTSpaRTACoeffs
+    {
+        bDeltaTerms
+        (
+            (1 2 0 24.94)
+            (1 0 1 2.65)
+            (2 0 0 2.96)
+            (3 0 1 2.49)
+            (3 0 0 20.05)
+            (4 1 0 2.49)
+            (4 0 0 14.93)
+        );
+        bRTerms
+        (
+            (1 0 0 0.4)
+        );
+        bDeltaScale             0.1;
+        productionConvention    consistent;
+    }

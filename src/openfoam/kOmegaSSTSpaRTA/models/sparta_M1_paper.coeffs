@@ -1,0 +1,21 @@
+    // SpaRTA M(1), eq. 25 of arXiv:1905.07510, with the literal printed production sign of eq. 3
+    // (sensitivity run for the sign ambiguity). Identical terms to sparta_M1_consistent.
+    kOmegaSSTSpaRTACoeffs
+    {
+        bDeltaTerms
+        (
+            (1 2 0 24.94)
+            (1 0 1 2.65)
+            (2 0 0 2.96)
+            (3 0 1 2.49)
+            (3 0 0 20.05)
+            (4 1 0 2.49)
+            (4 0 0 14.93)
+        );
+        bRTerms
+        (
+            (1 0 0 0.4)
+        );
+        bDeltaScale             1;
+        productionConvention    paper;
+    }

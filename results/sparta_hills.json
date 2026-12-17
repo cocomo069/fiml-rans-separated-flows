@@ -1,0 +1,849 @@
+{
+  "PH-a05": {
+    "reference_bubble": {
+      "x_sep": 1.2664681005095624,
+      "x_reatt": 6.55450519454064,
+      "length": 5.288037094031078,
+      "n_regions": 2,
+      "secondary": [
+        [
+          0.0357,
+          0.7166
+        ]
+      ]
+    },
+    "states": {
+      "SA baseline": {
+        "case": "PH-a05",
+        "time": "4143",
+        "status": "ok",
+        "E_U": 0.0564780599964344,
+        "E_U_reversed_ref": 0.31861122863268737,
+        "reversed_ref_cells": 3385,
+        "bubble": {
+          "x_sep": 1.375443403509522,
+          "x_reatt": 6.636341550805549,
+          "length": 5.260898147296027,
+          "n_regions": 3,
+          "secondary": [
+            [
+              0.1287,
+              0.6401
+            ],
+            [
+              7.0272,
+              7.0353
+            ]
+          ]
+        },
+        "x_reatt_abs_error": 0.08183635626490915
+      },
+      "SST baseline": {
+        "case": "PH-a05_SST",
+        "time": "6000",
+        "status": "ok",
+        "E_U": 0.05748873496721103,
+        "E_U_reversed_ref": 0.30461666364533013,
+        "reversed_ref_cells": 3385,
+        "bubble": {
+          "x_sep": 1.2305235666859327,
+          "x_reatt": 6.602839294616133,
+          "length": 5.3723157279302,
+          "n_regions": 2,
+          "secondary": [
+            [
+              0.1394,
+              0.6821
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            5000.0,
+            6000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 5.2241687077675506e-05,
+            "rms_dU_over_Ub_per_1000": 1.141435026740036e-05,
+            "dxr_h_per_1000": 1.9369528306278916e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.04833410007549244
+      },
+      "SpaRTA M(1) consistent, xi 0.1": {
+        "case": "PH-a05_SpaRTA_M1c_xi01",
+        "time": "5000",
+        "status": "ok",
+        "E_U": 0.05680421572463393,
+        "E_U_reversed_ref": 0.5141976981260458,
+        "reversed_ref_cells": 3385,
+        "bubble": {
+          "x_sep": 1.0454145977989768,
+          "x_reatt": 6.480418125293601,
+          "length": 5.435003527494624,
+          "n_regions": 3,
+          "secondary": [
+            [
+              0.1353,
+              0.7934
+            ],
+            [
+              7.0347,
+              7.0353
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            4000.0,
+            5000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.00013015795774842586,
+            "rms_dU_over_Ub_per_1000": 3.811081982476045e-05,
+            "dxr_h_per_1000": 4.636953381598197e-06
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.07408706924703967,
+        "relative_change_vs_SST": {
+          "E_U": 0.011907015225983393,
+          "E_U_reversed_ref": -0.688015658673007,
+          "x_reatt_abs_error": -0.5328115994985733
+        }
+      },
+      "SpaRTA M(2) consistent, xi 0.1": {
+        "case": "PH-a05_SpaRTA_M2c_xi01",
+        "time": "6000",
+        "status": "ok",
+        "E_U": 0.10396561519297609,
+        "E_U_reversed_ref": 0.9456783574698272,
+        "reversed_ref_cells": 3385,
+        "bubble": {
+          "x_sep": 0.9687922619123455,
+          "x_reatt": 4.0735915348815475,
+          "length": 3.1047992729692018,
+          "n_regions": 3,
+          "secondary": [
+            [
+              0.144,
+              0.8769
+            ],
+            [
+              5.8143,
+              6.4596
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            5000.0,
+            6000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.0002091157688375974,
+            "rms_dU_over_Ub_per_1000": 3.2268313587731794e-05,
+            "dxr_h_per_1000": 3.662947968607888e-06
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 2.480913659659093,
+        "relative_change_vs_SST": {
+          "E_U": -0.8084519558879381,
+          "E_U_reversed_ref": -2.1044866231313435,
+          "x_reatt_abs_error": -50.32843387554924
+        }
+      }
+    },
+    "xi1_attempts": {
+      "M1c": {
+        "case": "PH-a05_SpaRTA_M1c",
+        "log": "log.simpleFoam",
+        "last_iteration": "6",
+        "iterations": 6,
+        "fatal_signals": 1,
+        "status": "diverged"
+      },
+      "M2c": {
+        "case": "PH-a05_SpaRTA_M2c",
+        "log": "log.simpleFoam",
+        "last_iteration": "9",
+        "iterations": 9,
+        "fatal_signals": 1,
+        "status": "diverged"
+      }
+    }
+  },
+  "PH-a08": {
+    "reference_bubble": {
+      "x_sep": 0.15185385145873456,
+      "x_reatt": 5.2132442363901506,
+      "length": 5.061390384931416,
+      "n_regions": 2,
+      "secondary": [
+        [
+          6.4417,
+          7.0137
+        ]
+      ]
+    },
+    "states": {
+      "SA baseline": {
+        "case": "PH-a08",
+        "time": "4433",
+        "status": "ok",
+        "E_U": 0.07912661441036713,
+        "E_U_reversed_ref": 0.38406882228982453,
+        "reversed_ref_cells": 2243,
+        "bubble": {
+          "x_sep": 1.6134131259481541,
+          "x_reatt": 7.334796283538362,
+          "length": 5.721383157590209,
+          "n_regions": 2,
+          "secondary": [
+            [
+              0.185,
+              1.203
+            ]
+          ]
+        },
+        "x_reatt_abs_error": 2.121552047148212
+      },
+      "SST baseline": {
+        "case": "PH-a08_SST",
+        "time": "6000",
+        "status": "ok",
+        "E_U": 0.08375188828369245,
+        "E_U_reversed_ref": 0.3749176158470442,
+        "reversed_ref_cells": 2243,
+        "bubble": {
+          "x_sep": 1.5036983187738868,
+          "x_reatt": 7.261254623655507,
+          "length": 5.75755630488162,
+          "n_regions": 2,
+          "secondary": [
+            [
+              0.2024,
+              1.4098
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            5000.0,
+            6000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.0001022812518175383,
+            "rms_dU_over_Ub_per_1000": 6.831745745943646e-05,
+            "dxr_h_per_1000": 8.728123602597115e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 2.0480103872653563
+      },
+      "SpaRTA M(1) consistent, xi 0.1": {
+        "case": "PH-a08_SpaRTA_M1c_xi01",
+        "time": "8000",
+        "status": "ok",
+        "E_U": 0.033199434572167966,
+        "E_U_reversed_ref": 0.2531952180242506,
+        "reversed_ref_cells": 2243,
+        "bubble": {
+          "x_sep": 0.20779283164828138,
+          "x_reatt": 5.113797321414237,
+          "length": 4.906004489765956,
+          "n_regions": 2,
+          "secondary": [
+            [
+              6.543,
+              7.0439
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            7000.0,
+            8000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 2.5554505191829724e-05,
+            "rms_dU_over_Ub_per_1000": 1.479565409505092e-06,
+            "dxr_h_per_1000": 1.2144598636076864e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.09944691497591318,
+        "relative_change_vs_SST": {
+          "E_U": 0.603597778479792,
+          "E_U_reversed_ref": 0.32466438672877107,
+          "x_reatt_abs_error": 0.9514421823276485
+        }
+      },
+      "SpaRTA M(2) consistent, xi 0.1": {
+        "case": "PH-a08_SpaRTA_M2c_xi01",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.08591396370505289,
+        "E_U_reversed_ref": 0.7744033819721959,
+        "reversed_ref_cells": 2243,
+        "bubble": {
+          "x_sep": 0.23867532076994252,
+          "x_reatt": 3.9472703456183558,
+          "length": 3.7085950248484134,
+          "n_regions": 2,
+          "secondary": [
+            [
+              6.6431,
+              6.9394
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 3.077315025497113e-05,
+            "rms_dU_over_Ub_per_1000": 2.404744702134711e-05,
+            "dxr_h_per_1000": 9.45436794950183e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 1.2659738907717948,
+        "relative_change_vs_SST": {
+          "E_U": -0.025815243878882375,
+          "E_U_reversed_ref": -1.06552946364657,
+          "x_reatt_abs_error": 0.3818518213366047
+        }
+      }
+    },
+    "xi1_attempts": {
+      "M1c": {
+        "case": "PH-a08_SpaRTA_M1c",
+        "log": "log.simpleFoam",
+        "last_iteration": "7",
+        "iterations": 7,
+        "fatal_signals": 1,
+        "status": "diverged"
+      },
+      "M2c": {
+        "case": "PH-a08_SpaRTA_M2c",
+        "log": "log.simpleFoam",
+        "last_iteration": "11",
+        "iterations": 11,
+        "fatal_signals": 1,
+        "status": "diverged"
+      }
+    }
+  },
+  "PH-a10": {
+    "reference_bubble": {
+      "x_sep": 0.20872122175948116,
+      "x_reatt": 4.684256915014439,
+      "length": 4.475535693254958,
+      "n_regions": 2,
+      "secondary": [
+        [
+          7.0681,
+          7.1982
+        ]
+      ]
+    },
+    "states": {
+      "SA baseline": {
+        "case": "PH-a10",
+        "time": "4782",
+        "status": "ok",
+        "E_U": 0.0963657063458606,
+        "E_U_reversed_ref": 0.5454661612248098,
+        "reversed_ref_cells": 1708,
+        "bubble": {
+          "x_sep": 0.2508157444425315,
+          "x_reatt": 7.7475718823742055,
+          "length": 7.496756137931674,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "x_reatt_abs_error": 3.0633149673597666
+      },
+      "SST baseline": {
+        "case": "PH-a10_SST",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.10313096196118283,
+        "E_U_reversed_ref": 0.47326255506887455,
+        "reversed_ref_cells": 1708,
+        "bubble": {
+          "x_sep": 0.2732640568280144,
+          "x_reatt": 7.642335104480883,
+          "length": 7.369071047652868,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.0002873631012594549,
+            "rms_dU_over_Ub_per_1000": 3.53509057279507e-05,
+            "dxr_h_per_1000": 0.00012984352502432017
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 2.958078189466444
+      },
+      "SpaRTA M(1) consistent, xi 0.1": {
+        "case": "PH-a10_SpaRTA_M1c_xi01",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.031902966853845,
+        "E_U_reversed_ref": 0.17465116353002086,
+        "reversed_ref_cells": 1708,
+        "bubble": {
+          "x_sep": 0.28355286165725585,
+          "x_reatt": 5.026102774175646,
+          "length": 4.74254991251839,
+          "n_regions": 2,
+          "secondary": [
+            [
+              7.0775,
+              7.2651
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.00031580183875064613,
+            "rms_dU_over_Ub_per_1000": 3.162614533551408e-05,
+            "dxr_h_per_1000": 0.00035459038684404476
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.34184585916120724,
+        "relative_change_vs_SST": {
+          "E_U": 0.6906557812788281,
+          "E_U_reversed_ref": 0.6309634859985835,
+          "x_reatt_abs_error": 0.8844365032748283
+        }
+      },
+      "SpaRTA M(2) consistent, xi 0.1": {
+        "case": "PH-a10_SpaRTA_M2c_xi01",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.0790336287381049,
+        "E_U_reversed_ref": 0.689737475459961,
+        "reversed_ref_cells": 1708,
+        "bubble": {
+          "x_sep": 0.3059234340243646,
+          "x_reatt": 3.886125498027036,
+          "length": 3.5802020640026715,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 6.13485528722833e-05,
+            "rms_dU_over_Ub_per_1000": 4.215454283116165e-05,
+            "dxr_h_per_1000": 0.00017084852820392626
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.798131416987403,
+        "relative_change_vs_SST": {
+          "E_U": 0.23365760160511112,
+          "E_U_reversed_ref": -0.45740977829860757,
+          "x_reatt_abs_error": 0.7301858281402075
+        }
+      }
+    },
+    "xi1_attempts": {
+      "M1c": {
+        "case": "PH-a10_SpaRTA_M1c",
+        "log": "log.simpleFoam",
+        "last_iteration": "7",
+        "iterations": 7,
+        "fatal_signals": 1,
+        "status": "diverged"
+      },
+      "M2c": {
+        "case": "PH-a10_SpaRTA_M2c",
+        "log": "log.simpleFoam",
+        "last_iteration": "12",
+        "iterations": 12,
+        "fatal_signals": 1,
+        "status": "diverged"
+      }
+    }
+  },
+  "PH-a12": {
+    "reference_bubble": {
+      "x_sep": 0.3116268138248005,
+      "x_reatt": 4.499051247960084,
+      "length": 4.187424434135283,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "states": {
+      "SA baseline": {
+        "case": "PH-a12",
+        "time": "4925",
+        "status": "ok",
+        "E_U": 0.12317430414236301,
+        "E_U_reversed_ref": 0.6422711077715655,
+        "reversed_ref_cells": 1370,
+        "bubble": {
+          "x_sep": 0.31358894473075744,
+          "x_reatt": 8.127063249707264,
+          "length": 7.8134743049765065,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "x_reatt_abs_error": 3.62801200174718
+      },
+      "SST baseline": {
+        "case": "PH-a12_SST",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.13239175153551153,
+        "E_U_reversed_ref": 0.536736567375702,
+        "reversed_ref_cells": 1370,
+        "bubble": {
+          "x_sep": 0.3352606369052046,
+          "x_reatt": 7.964999561298606,
+          "length": 7.6297389243934015,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.00047552524169470247,
+            "rms_dU_over_Ub_per_1000": 7.020795591789737e-05,
+            "dxr_h_per_1000": 0.00033725111177407285
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 3.4659483133385223
+      },
+      "SpaRTA M(1) consistent, xi 0.1": {
+        "case": "PH-a12_SpaRTA_M1c_xi01",
+        "time": "9000",
+        "status": "ok",
+        "E_U": 0.04137035109435978,
+        "E_U_reversed_ref": 0.21283789737928474,
+        "reversed_ref_cells": 1370,
+        "bubble": {
+          "x_sep": 0.358070326680283,
+          "x_reatt": 4.967548027970966,
+          "length": 4.6094777012906825,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            8000.0,
+            9000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 7.055688512559022e-05,
+            "rms_dU_over_Ub_per_1000": 4.12691826352333e-06,
+            "dxr_h_per_1000": 7.031497640408446e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.4684967800108817,
+        "relative_change_vs_SST": {
+          "E_U": 0.6875156449360595,
+          "E_U_reversed_ref": 0.6034592939699903,
+          "x_reatt_abs_error": 0.8648286882386861
+        }
+      },
+      "SpaRTA M(2) consistent, xi 0.1": {
+        "case": "PH-a12_SpaRTA_M2c_xi01",
+        "time": "7000",
+        "status": "ok",
+        "E_U": 0.06975044830852109,
+        "E_U_reversed_ref": 0.724300458075069,
+        "reversed_ref_cells": 1370,
+        "bubble": {
+          "x_sep": 0.3986506831140091,
+          "x_reatt": 3.828819392059414,
+          "length": 3.4301687089454047,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            6000.0,
+            7000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.0001874317128549273,
+            "rms_dU_over_Ub_per_1000": 7.323837782080965e-05,
+            "dxr_h_per_1000": 0.0002676938427494946
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.6702318559006701,
+        "relative_change_vs_SST": {
+          "E_U": 0.4731511026968181,
+          "E_U_reversed_ref": -0.3494524168838251,
+          "x_reatt_abs_error": 0.8066238168292015
+        }
+      }
+    },
+    "xi1_attempts": {
+      "M1c": {
+        "case": "PH-a12_SpaRTA_M1c",
+        "log": "log.simpleFoam",
+        "last_iteration": "7",
+        "iterations": 7,
+        "fatal_signals": 1,
+        "status": "diverged"
+      },
+      "M2c": {
+        "case": "PH-a12_SpaRTA_M2c",
+        "log": "log.simpleFoam",
+        "last_iteration": "16",
+        "iterations": 16,
+        "fatal_signals": 1,
+        "status": "diverged"
+      }
+    }
+  },
+  "PH-a15": {
+    "reference_bubble": {
+      "x_sep": 0.4798024450935445,
+      "x_reatt": 4.097100984031225,
+      "length": 3.61729853893768,
+      "n_regions": 1,
+      "secondary": []
+    },
+    "states": {
+      "SA baseline": {
+        "case": "PH-a15",
+        "time": "5102",
+        "status": "ok",
+        "E_U": 0.15181218345439768,
+        "E_U_reversed_ref": 0.8315665287034656,
+        "reversed_ref_cells": 951,
+        "bubble": {
+          "x_sep": 0.4299892749960031,
+          "x_reatt": 8.62785444180342,
+          "length": 8.197865166807416,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "x_reatt_abs_error": 4.530753457772195
+      },
+      "SST baseline": {
+        "case": "PH-a15_SST",
+        "time": "10000",
+        "status": "ok",
+        "E_U": 0.1676054275282454,
+        "E_U_reversed_ref": 0.6461642326020755,
+        "reversed_ref_cells": 951,
+        "bubble": {
+          "x_sep": 0.4558802927903092,
+          "x_reatt": 7.844102091342962,
+          "length": 7.388221798552653,
+          "n_regions": 2,
+          "secondary": [
+            [
+              7.9093,
+              8.2577
+            ]
+          ]
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            9000.0,
+            10000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 4.904394642789002e-06,
+            "rms_dU_over_Ub_per_1000": 8.539861825886292e-07,
+            "dxr_h_per_1000": 6.680002662928786e-05
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 3.7470011073117373
+      },
+      "SpaRTA M(1) consistent, xi 0.1": {
+        "case": "PH-a15_SpaRTA_M1c_xi01",
+        "time": "8000",
+        "status": "ok",
+        "E_U": 0.06469234530870038,
+        "E_U_reversed_ref": 0.3144961548405707,
+        "reversed_ref_cells": 951,
+        "bubble": {
+          "x_sep": 0.4889072610864276,
+          "x_reatt": 4.952976109230067,
+          "length": 4.46406884814364,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            7000.0,
+            8000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 6.0701564740780596e-05,
+            "rms_dU_over_Ub_per_1000": 2.5546152739178207e-05,
+            "dxr_h_per_1000": 0.0002436123158258141
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.8558751251988426,
+        "relative_change_vs_SST": {
+          "E_U": 0.6140199857322746,
+          "E_U_reversed_ref": 0.5132875839101952,
+          "x_reatt_abs_error": 0.7715839679020312
+        }
+      },
+      "SpaRTA M(2) consistent, xi 0.1": {
+        "case": "PH-a15_SpaRTA_M2c_xi01",
+        "time": "8000",
+        "status": "ok",
+        "E_U": 0.06905150003334812,
+        "E_U_reversed_ref": 0.9257355808421062,
+        "reversed_ref_cells": 951,
+        "bubble": {
+          "x_sep": 0.5538850645061694,
+          "x_reatt": 3.7492106989270937,
+          "length": 3.195325634420924,
+          "n_regions": 1,
+          "secondary": []
+        },
+        "steadiness_at_stop": {
+          "steady": true,
+          "interval": [
+            7000.0,
+            8000.0
+          ],
+          "checks": {
+            "dE_U_rel_per_1000": 0.00042341918978295315,
+            "rms_dU_over_Ub_per_1000": 4.653617527291191e-05,
+            "dxr_h_per_1000": 0.0004600388608357875
+          },
+          "passed": {
+            "dE_U_rel_per_1000": true,
+            "dxr_h_per_1000": true,
+            "rms_dU_over_Ub_per_1000": true
+          }
+        },
+        "x_reatt_abs_error": 0.347890285104131,
+        "relative_change_vs_SST": {
+          "E_U": 0.5880115515846804,
+          "E_U_reversed_ref": -0.4326629889652186,
+          "x_reatt_abs_error": 0.9071550087281072
+        }
+      }
+    },
+    "xi1_attempts": {
+      "M1c": {
+        "case": "PH-a15_SpaRTA_M1c",
+        "log": "log.simpleFoam",
+        "last_iteration": "9",
+        "iterations": 9,
+        "fatal_signals": 1,
+        "status": "diverged"
+      },
+      "M2c": {
+        "case": "PH-a15_SpaRTA_M2c",
+        "log": "log.simpleFoam",
+        "last_iteration": "22",
+        "iterations": 22,
+        "fatal_signals": 1,
+        "status": "diverged"
+      }
+    }
+  }
+}

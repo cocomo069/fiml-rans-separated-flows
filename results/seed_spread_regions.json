@@ -1,0 +1,486 @@
+{
+  "PH-a05": {
+    "restart_time": "4143",
+    "regions": {
+      "shear_layer_driver": {
+        "n_cells": 4,
+        "median_beta": {
+          "reference (seed 1)": 0.5784712608185,
+          "seed 2": 0.9428218711495,
+          "seed 3": 0.4532702783195
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.554759428914,
+            0.601963973104
+          ],
+          "seed 2": [
+            0.938003348448,
+            0.943794230486
+          ],
+          "seed 3": [
+            0.443384256928,
+            0.463380846258
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.48981076530943485,
+          "reference (seed 1) vs seed 3": 0.24327006974511042,
+          "seed 2 vs seed 3": 0.7320060195120399
+        },
+        "relative_spread_of_medians": 1.080043444818427,
+        "mean_pair_rms_log_beta": 0.4883622848555284
+      },
+      "recirculation_base": {
+        "n_cells": 3448,
+        "median_beta": {
+          "reference (seed 1)": 1.34961369297,
+          "seed 2": 3.8753280205499996,
+          "seed 3": 4.789072848669999
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.2966755742,
+            1.38762036415
+          ],
+          "seed 2": [
+            3.6697750607465003,
+            4.25128855549
+          ],
+          "seed 3": [
+            4.5016063079835,
+            5.229094080472626
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 1.6769430416813282,
+          "reference (seed 1) vs seed 3": 1.4140082583684874,
+          "seed 2 vs seed 3": 0.89686892533977
+        },
+        "relative_spread_of_medians": 2.5484767779222977,
+        "mean_pair_rms_log_beta": 1.3292734084631952
+      },
+      "reversed_reference": {
+        "n_cells": 3385,
+        "median_beta": {
+          "reference (seed 1)": 1.33577774067,
+          "seed 2": 3.56308598197,
+          "seed 3": 4.21999361958
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.29025624967075,
+            1.38326043529
+          ],
+          "seed 2": [
+            3.27373096166,
+            3.78258244448
+          ],
+          "seed 3": [
+            3.90328950637,
+            4.53469490127
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 1.6126924044935451,
+          "reference (seed 1) vs seed 3": 1.2645621690987878,
+          "seed 2 vs seed 3": 0.9064929881959802
+        },
+        "relative_spread_of_medians": 2.159203429653899,
+        "mean_pair_rms_log_beta": 1.2612491872627711
+      },
+      "active": {
+        "n_cells": 3452,
+        "median_beta": {
+          "reference (seed 1)": 1.347320360465,
+          "seed 2": 3.861153185045,
+          "seed 3": 4.775755133220001
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.29624320872,
+            1.3847278040726252
+          ],
+          "seed 2": [
+            3.66183517401,
+            4.226018324799749
+          ],
+          "seed 3": [
+            4.486730740772501,
+            5.2168491271
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 1.67600659132677,
+          "reference (seed 1) vs seed 3": 1.413170526436699,
+          "seed 2 vs seed 3": 0.8966861577935934
+        },
+        "relative_spread_of_medians": 2.544632199851672,
+        "mean_pair_rms_log_beta": 1.3286210918523542
+      }
+    }
+  },
+  "PH-a08": {
+    "restart_time": "4433",
+    "regions": {
+      "shear_layer_driver": {
+        "n_cells": 17,
+        "median_beta": {
+          "reference (seed 1)": 1.35656924799,
+          "seed 2": 1.88901737984,
+          "seed 3": 1.61000904963
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.32593346845,
+            1.3830109744
+          ],
+          "seed 2": [
+            1.82982885772,
+            1.95747635882
+          ],
+          "seed 3": [
+            1.51641514316,
+            1.68463644899
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.33243744657949537,
+          "reference (seed 1) vs seed 3": 0.16746828366568373,
+          "seed 2 vs seed 3": 0.17105250936582325
+        },
+        "relative_spread_of_medians": 0.39249609457012036,
+        "mean_pair_rms_log_beta": 0.22365274653700076
+      },
+      "recirculation_base": {
+        "n_cells": 3091,
+        "median_beta": {
+          "reference (seed 1)": 1.17434410424,
+          "seed 2": 1.34174940556,
+          "seed 3": 1.12862187343
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.14192415401,
+            1.21876122877
+          ],
+          "seed 2": [
+            1.3156328024,
+            1.37720644099
+          ],
+          "seed 3": [
+            1.11979862439,
+            1.14341828991
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.9339817479266448,
+          "reference (seed 1) vs seed 3": 0.7325820221384033,
+          "seed 2 vs seed 3": 0.37542167857999237
+        },
+        "relative_spread_of_medians": 0.18883873965891096,
+        "mean_pair_rms_log_beta": 0.6806618162150135
+      },
+      "reversed_reference": {
+        "n_cells": 2243,
+        "median_beta": {
+          "reference (seed 1)": 1.03660376107,
+          "seed 2": 1.47741706278,
+          "seed 3": 1.22292659468
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.989654775962,
+            1.09319757054
+          ],
+          "seed 2": [
+            1.44131011294,
+            1.50725302912
+          ],
+          "seed 3": [
+            1.20514865103,
+            1.23860079152
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.8562621391547123,
+          "reference (seed 1) vs seed 3": 0.6800100599821667,
+          "seed 2 vs seed 3": 0.28976361820286434
+        },
+        "relative_spread_of_medians": 0.4252476387457682,
+        "mean_pair_rms_log_beta": 0.6086786057799144
+      },
+      "active": {
+        "n_cells": 3108,
+        "median_beta": {
+          "reference (seed 1)": 1.185511751035,
+          "seed 2": 1.347781554975,
+          "seed 3": 1.12939994953
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.14504301573,
+            1.224029960853625
+          ],
+          "seed 2": [
+            1.320464385025,
+            1.3825178280500001
+          ],
+          "seed 3": [
+            1.1216078810902501,
+            1.143790807676375
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.9316762695558848,
+          "reference (seed 1) vs seed 3": 0.7306193555118273,
+          "seed 2 vs seed 3": 0.3745809220417919
+        },
+        "relative_spread_of_medians": 0.19336073596946735,
+        "mean_pair_rms_log_beta": 0.6789588490365013
+      }
+    }
+  },
+  "PH-a12": {
+    "restart_time": "4925",
+    "regions": {
+      "shear_layer_driver": {
+        "n_cells": 23,
+        "median_beta": {
+          "reference (seed 1)": 1.58441288049,
+          "seed 2": 1.58072639033,
+          "seed 3": 1.52988625954
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.51549338457,
+            1.64922287035
+          ],
+          "seed 2": [
+            1.56657867534,
+            1.60294787666
+          ],
+          "seed 3": [
+            1.46496753451,
+            1.57310684183
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.06190157023071829,
+          "reference (seed 1) vs seed 3": 0.1140287149918319,
+          "seed 2 vs seed 3": 0.06879430754722496
+        },
+        "relative_spread_of_medians": 0.035640963901718274,
+        "mean_pair_rms_log_beta": 0.08157486425659172
+      },
+      "recirculation_base": {
+        "n_cells": 2535,
+        "median_beta": {
+          "reference (seed 1)": 1.03331043946,
+          "seed 2": 1.11024611812,
+          "seed 3": 1.25168031198
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.99873891189,
+            1.05686878209
+          ],
+          "seed 2": [
+            1.08695614272,
+            1.12314358261
+          ],
+          "seed 3": [
+            1.23419871065,
+            1.26312116365
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.7102166510265151,
+          "reference (seed 1) vs seed 3": 0.54776398048224,
+          "seed 2 vs seed 3": 0.3404458205568988
+        },
+        "relative_spread_of_medians": 0.21133036518446333,
+        "mean_pair_rms_log_beta": 0.5328088173552179
+      },
+      "reversed_reference": {
+        "n_cells": 1370,
+        "median_beta": {
+          "reference (seed 1)": 0.9853613513495,
+          "seed 2": 1.199127921875,
+          "seed 3": 1.289792082305
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.9516309916917124,
+            1.00126638827
+          ],
+          "seed 2": [
+            1.16305932316,
+            1.23421325071975
+          ],
+          "seed 3": [
+            1.2642390849715,
+            1.305870108925
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.5983367192947419,
+          "reference (seed 1) vs seed 3": 0.4378235070624449,
+          "seed 2 vs seed 3": 0.30603066971262594
+        },
+        "relative_spread_of_medians": 0.3089533910971517,
+        "mean_pair_rms_log_beta": 0.44739696535660417
+      },
+      "active": {
+        "n_cells": 2558,
+        "median_beta": {
+          "reference (seed 1)": 1.0419196083900002,
+          "seed 2": 1.11372865988,
+          "seed 3": 1.2547015488
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.0033436973656251,
+            1.0605864760055
+          ],
+          "seed 2": [
+            1.089639007315,
+            1.12848535169
+          ],
+          "seed 3": [
+            1.238346243805875,
+            1.264686434885
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.70692203392744,
+          "reference (seed 1) vs seed 3": 0.5453146766311876,
+          "seed 2 vs seed 3": 0.3389195401934112
+        },
+        "relative_spread_of_medians": 0.20422107300465883,
+        "mean_pair_rms_log_beta": 0.5303854169173463
+      }
+    }
+  },
+  "PH-a15": {
+    "restart_time": "5102",
+    "regions": {
+      "shear_layer_driver": {
+        "n_cells": 19,
+        "median_beta": {
+          "reference (seed 1)": 1.16707274613,
+          "seed 2": 1.19860525073,
+          "seed 3": 1.49603308407
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.12005594234,
+            1.21507150271
+          ],
+          "seed 2": [
+            1.14367636195,
+            1.26228964366
+          ],
+          "seed 3": [
+            1.48394856773,
+            1.5079189663
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.07269221925230684,
+          "reference (seed 1) vs seed 3": 0.2707688549573252,
+          "seed 2 vs seed 3": 0.23149652107905574
+        },
+        "relative_spread_of_medians": 0.28186789472278306,
+        "mean_pair_rms_log_beta": 0.19165253176289596
+      },
+      "recirculation_base": {
+        "n_cells": 2145,
+        "median_beta": {
+          "reference (seed 1)": 0.826590587095,
+          "seed 2": 0.925236543798,
+          "seed 3": 1.15215821785
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.790966882829625,
+            0.884111749812
+          ],
+          "seed 2": [
+            0.913332428839,
+            0.934207552548
+          ],
+          "seed 3": [
+            1.1277120889999999,
+            1.17442146808
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.9687413070156057,
+          "reference (seed 1) vs seed 3": 1.1271619182649328,
+          "seed 2 vs seed 3": 0.31046696552234426
+        },
+        "relative_spread_of_medians": 0.3938680597600159,
+        "mean_pair_rms_log_beta": 0.8021233969342942
+      },
+      "reversed_reference": {
+        "n_cells": 951,
+        "median_beta": {
+          "reference (seed 1)": 1.09455186015,
+          "seed 2": 0.927748921574,
+          "seed 3": 1.1638905707
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            1.0783426028445,
+            1.11554151941
+          ],
+          "seed 2": [
+            0.92181969749,
+            0.934673810087
+          ],
+          "seed 3": [
+            1.13152202312,
+            1.19819227139
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.43411666456582293,
+          "reference (seed 1) vs seed 3": 0.5637548004893461,
+          "seed 2 vs seed 3": 0.3424348987822534
+        },
+        "relative_spread_of_medians": 0.2545318497653081,
+        "mean_pair_rms_log_beta": 0.4467687879458075
+      },
+      "active": {
+        "n_cells": 2164,
+        "median_beta": {
+          "reference (seed 1)": 0.834773749728,
+          "seed 2": 0.926906544926,
+          "seed 3": 1.156248831155
+        },
+        "median_ci95": {
+          "reference (seed 1)": [
+            0.79772836951,
+            0.89680505470935
+          ],
+          "seed 2": [
+            0.917477063795875,
+            0.9370912188187375
+          ],
+          "seed 3": [
+            1.131619777887875,
+            1.182196240475125
+          ]
+        },
+        "pair_rms_log_beta": {
+          "reference (seed 1) vs seed 2": 0.9643177758456506,
+          "reference (seed 1) vs seed 3": 1.1222851300565306,
+          "seed 2 vs seed 3": 0.3098347247359271
+        },
+        "relative_spread_of_medians": 0.38510444480525235,
+        "mean_pair_rms_log_beta": 0.7988125435460361
+      }
+    }
+  }
+}

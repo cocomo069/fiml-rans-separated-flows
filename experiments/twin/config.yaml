@@ -1,0 +1,51 @@
+# twin, the twin experiment. Gate for the inversion campaign.
+#
+# A known correction is imposed, synthetic observations are generated from it with
+# noise, and the inversion is asked to recover it starting from beta = 1. This is
+# the only end to end validation of the loop before the campaign spends days of
+# compute on fields nobody has ground truth for.
+#
+# RESPECIFIED after the first run failed. That run stopped at inversion iteration 0
+# with the discrepancy principle satisfied (misfit 0.209 against a threshold of
+# 2.04), because the imposed correction was far weaker than the real model error
+# and the inversion had been told the observations were 2.5 times noisier than they
+# were. Inspecting that failure exposed a defect that would have voided the whole
+# campaign: at the planned sigma_obs of 5 percent, the REAL problem's initial
+# misfit is 1.616, also below the threshold, so every one of the 21 planned
+# inversions would have stopped immediately and inferred nothing.
+#
+# The correction below is `c2_wide` from the calibration (results/twin_calibration.json): E_U 0.127 and
+# reattachment 5.007 against the real problem's 0.096 and 4.684.
+
+name: twin
+case: PH-a10
+restart_time: '4782'
+end_time: 2000
+truth:
+  amplitude: 1.5
+  x0: 2.5
+  y0: 1.15
+  lx: 2.5
+  ly: 0.4
+  noise_frac: 0.02
+  seed: 42
+kl:
+  sigma: 0.5
+  ell_x: 0.5
+  ell_y: 0.25
+  n_kl: 40
+  n_landmarks: 3000
+  seed: 0
+eki:
+  observe_variant: full
+  sigma_obs_frac: 0.02
+  n_ensemble: 36
+  n_iter: 10
+  seed: 1
+  tau: 1.43
+  rho: 0.7
+  beta_clip:
+  - -2.3
+  - 2.3
+  max_workers: 2
+  chained_restart_cap: 900

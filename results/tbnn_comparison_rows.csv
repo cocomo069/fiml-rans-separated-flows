@@ -1,0 +1,19 @@
+case,metric,SST,bDNS_ceiling,bSST_control,TBNN_frozen0,TBNN_frozen300,TBNN_coupled
+PH-a05,whole-field E_U,0.0575,0.1204,0.0575,0.2029,0.0810,diverged
+PH-a08,whole-field E_U,0.0838,0.1417,0.0838,0.2591,0.1191,diverged
+PH-a10,whole-field E_U,0.1031,0.1643,0.1031,0.2815,0.1407,diverged
+PH-a12,whole-field E_U,0.1324,0.1907,0.1325,0.3204,0.1774,diverged
+PH-a15,whole-field E_U,0.1676,0.2359,0.1676,0.3825,0.2198,diverged
+PH-Re10595,whole-field E_U,0.1246,missing,0.1246,0.3520,0.1731,diverged
+PH-a05,recirculation E_U,0.3046,0.5674,0.3046,0.7810,0.5059,diverged
+PH-a08,recirculation E_U,0.3749,0.5643,0.3746,0.5652,0.5318,diverged
+PH-a10,recirculation E_U,0.4733,0.6497,0.4733,0.5143,0.5231,diverged
+PH-a12,recirculation E_U,0.5367,0.6127,0.5363,0.5074,0.5341,diverged
+PH-a15,recirculation E_U,0.6462,0.6687,0.6462,0.4887,0.5620,diverged
+PH-Re10595,recirculation E_U,0.4251,missing,0.4253,0.5507,0.5159,diverged
+PH-a05,reattachment error (h),0.0483,0.1166,0.0483,3.0104,0.0785,diverged
+PH-a08,reattachment error (h),2.0480,2.1986,2.0482,1.3565,2.0581,diverged
+PH-a10,reattachment error (h),2.9581,3.2211,2.9581,3.1049,3.0849,diverged
+PH-a12,reattachment error (h),3.4659,3.8057,3.4662,3.3806,3.5150,diverged
+PH-a15,reattachment error (h),3.7470,4.8756,3.7470,0.3869,4.4788,diverged
+PH-Re10595,reattachment error (h),2.8305,missing,2.8304,2.7399,2.9514,diverged

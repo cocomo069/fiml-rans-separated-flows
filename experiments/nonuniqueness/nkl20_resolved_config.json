@@ -1,0 +1,26 @@
+{
+  "variant": "nkl20",
+  "case": "PH-a10",
+  "seed": 1,
+  "kl_sigma": 0.5,
+  "kl_ell_x": 0.5,
+  "kl_ell_y": 0.25,
+  "ne": 36,
+  "n_kl": 20,
+  "observe_variant": "full",
+  "basis_name": "PH-a10_inversion",
+  "tau": 1.43,
+  "rho": 0.7,
+  "beta_clip": [
+    -2.3,
+    2.3
+  ],
+  "n_iter": 10,
+  "end_time": 2000,
+  "chained_cap": 900,
+  "kl_landmarks": 3000,
+  "kl_seed": 0,
+  "sigma_obs_frac": 0.02,
+  "restart_time": "4782",
+  "max_workers": 4
+}

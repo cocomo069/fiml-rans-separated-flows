@@ -1,0 +1,48 @@
+{
+  "baseline": "cases/periodic_hills/PH-Re10595_SST",
+  "baseline_time": "7000",
+  "reference": "cases/periodic_hills/PH-Re10595_SST/reference/UDNS",
+  "n_cells": 14751,
+  "baseline_E_U": 0.12458845990261024,
+  "gate_band": [
+    0.16,
+    0.29
+  ],
+  "published_ratios_PH10595": {
+    "M1": 0.22287,
+    "M2": 0.38867,
+    "M3": 0.22744
+  },
+  "cases": {
+    "PH-Re10595_SpaRTA_M1c_xi01": {
+      "time": "7000",
+      "E_U": 0.05756904049756121,
+      "ratio_cell": 0.38059887243904417,
+      "ratio_volume": 0.21351202896575464,
+      "diagnostic_streamwise_ratio_cell": 0.39319745387297306,
+      "diagnostic_streamwise_ratio_volume": 0.22068152214562323
+    },
+    "PH-Re10595_SpaRTA_M1p_xi01": {
+      "time": "7000",
+      "E_U": 0.0576709867474241,
+      "ratio_cell": 0.3819981171545138,
+      "ratio_volume": 0.21426889492399281,
+      "diagnostic_streamwise_ratio_cell": 0.3946598928194557,
+      "diagnostic_streamwise_ratio_volume": 0.2215193147483701
+    },
+    "PH-Re10595_SpaRTA_M2c_xi01": {
+      "time": "7000",
+      "E_U": 0.08860403065286872,
+      "ratio_cell": 0.575716470790111,
+      "ratio_volume": 0.5057679704556374,
+      "diagnostic_streamwise_ratio_cell": 0.5797180800369999,
+      "diagnostic_streamwise_ratio_volume": 0.5008281896803582
+    }
+  },
+  "gate": {
+    "model": "PH-Re10595_SpaRTA_M1c_xi01",
+    "ratio_cell": 0.38059887243904417,
+    "ratio_volume": 0.21351202896575464,
+    "passed": false
+  }
+}
